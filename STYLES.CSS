@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+h1{
+    color: white;
+}
+#add{
+    background-color: greenyellow;
+}
+#del{
+    background-color: red;
+}
+button{
+display: flex;
+justify-content: center;
+align-items: center;
+    border: none;
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    cursor: pointer;
+}
